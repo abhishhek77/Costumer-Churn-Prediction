@@ -1,0 +1,25 @@
+{
+  "model": "Logistic Regression",
+  "test_roc_auc": 0.8271330024255397,
+  "test_pr_auc": 0.6554532377963933,
+  "threshold": 0.3,
+  "cv": {
+    "Logistic Regression": 0.8200707567832121,
+    "Random Forest": 0.8076692758717471,
+    "Gradient Boosting": 0.8114309446226414
+  },
+  "top_features": [
+    "Contract",
+    "tenure",
+    "MonthlyCharges",
+    "TechSupport",
+    "PaymentMethod"
+  ],
+  "max_profit": 42850.0,
+  "contact_all_profit": 36650.0,
+  "assumptions": {
+    "offer_cost": 20,
+    "value": 300,
+    "success_rate": 0.5
+  }
+}
