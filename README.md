@@ -1,3 +1,5 @@
+live at: https://kkzhmgnzffeh6qde2qftwa.streamlit.app/
+
 # Customer Churn Prediction: End-to-End Data Science Project
 
 Predict which telecom customers are about to leave, and decide **who is worth contacting** based on business cost, not just accuracy.
